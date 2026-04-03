@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>量涌网络科技 — 让流量变回头客</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">量涌网络</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-link active">首页</a></li>
+                <li><a href="#about" class="nav-link">关于</a></li>
+                <li><a href="#services" class="nav-link">服务</a></li>
+                <li><a href="#cases" class="nav-link">案例</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">联系我们</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <canvas id="heroCanvas" class="hero-canvas"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">🚀 专注本地商家同城获客与私域深耕</div>
+            <h1 class="hero-title">
+                <span class="title-line">让流量</span>
+                <span class="title-line gradient-text">变成回头客</span>
+            </h1>
+            <p class="hero-subtitle">自研轻量化客户管理系统，免费帮商家分析客户消费习惯、频次与偏好，不用花几十万买收银系统，就能让熟客复购率提升 30% 以上。</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">免费体验 →</a>
+                <a href="#services" class="btn btn-outline">了解服务</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="12">0</span>+
+                    <span class="stat-label">合作门店</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="30">0</span>%+
+                    <span class="stat-label">复购提升</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="0">0</span>元
+                    <span class="stat-label">系统费用</span>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator">
+            <span class="scroll-arrow"></span>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">关于我们</span>
+                <h2 class="section-title">深耕本地生活<br>做商家最靠谱的伙伴</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-card reveal">
+                    <div class="card-icon">🎯</div>
+                    <h3>专注</h3>
+                    <p>深耕本地商家同城获客与私域运营，不做泛泛之事，只把一件事做到极致。</p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="card-icon">💡</div>
+                    <h3>理念</h3>
+                    <p>不花冤枉钱也能做好客户运营。轻量化系统，零门槛上手，效果说话。</p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="card-icon">📊</div>
+                    <h3>方法</h3>
+                    <p>通过数据分析客户消费习惯、频次与偏好，针对性制定复购运营策略。</p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="card-icon">🤝</div>
+                    <h3>承诺</h3>
+                    <p>不管你是开餐馆、搞建材还是做娱乐行业，我们都能帮你把流量变成回头客。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">核心服务</span>
+                <h2 class="section-title">一套系统<br>解决获客与复购难题</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-number">01</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><path d="M24 4L4 14v20l20 10 20-10V14L24 4z" stroke="currentColor" stroke-width="2"/><path d="M4 14l20 10m0 0l20-10m-20 10v20" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>轻量化客户管理系统</h3>
+                    <p>自研轻量级系统，无需购买昂贵收银设备，零成本部署，快速上手管理客户数据。</p>
+                    <ul class="service-features">
+                        <li>客户档案自动建立</li>
+                        <li>消费行为智能分析</li>
+                        <li>零硬件投入</li>
+                    </ul>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-number">02</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="14" height="14" rx="2" stroke="currentColor" stroke-width="2"/><rect x="28" y="6" width="14" height="14" rx="2" stroke="currentColor" stroke-width="2"/><rect x="6" y="28" width="14" height="14" rx="2" stroke="currentColor" stroke-width="2"/><rect x="28" y="28" width="14" height="14" rx="2" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>客户数据分析</h3>
+                    <p>免费帮商家分析客户消费习惯、到店频次与偏好，精准画像，让每一次营销都有据可依。</p>
+                    <ul class="service-features">
+                        <li>消费习惯分析</li>
+                        <li>到店频次统计</li>
+                        <li>客户偏好洞察</li>
+                    </ul>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-number">03</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2"/><path d="M24 12v12l8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>复购运营策略</h3>
+                    <p>基于数据分析结果，针对性制定复购运营方案，让熟客复购率提升 30% 以上。</p>
+                    <ul class="service-features">
+                        <li>精准营销触达</li>
+                        <li>会员分层运营</li>
+                        <li>复购活动策划</li>
+                    </ul>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-number">04</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><path d="M8 36V20l16-12 16 12v16H8z" stroke="currentColor" stroke-width="2"/><rect x="18" y="26" width="12" height="10" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>同城流量运营</h3>
+                    <p>深耕行业流量运营，从同城引流到私域沉淀，全链路打通，让新客变熟客、熟客变常客。</p>
+                    <ul class="service-features">
+                        <li>同城引流方案</li>
+                        <li>私域流量搭建</li>
+                        <li>全行业适配</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cases Section -->
+    <section class="section cases" id="cases">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">成功案例</span>
+                <h2 class="section-title">12家门店已验证<br>效果看得见</h2>
+            </div>
+            <div class="cases-grid">
+                <div class="case-card reveal">
+                    <div class="case-badge">餐饮</div>
+                    <h3>某本地餐饮连锁门店</h3>
+                    <p>通过客户消费数据分析，制定针对性复购策略，3个月内会员复购率提升35%，客单价增长20%。</p>
+                    <div class="case-metrics">
+                        <div class="metric"><span>35%</span>复购提升</div>
+                        <div class="metric"><span>20%</span>客单增长</div>
+                    </div>
+                </div>
+                <div class="case-card reveal">
+                    <div class="case-badge">餐饮</div>
+                    <h3>某特色餐厅</h3>
+                    <p>搭建私域会员体系，结合消费偏好推送个性化优惠，月均到店频次从2.1次提升至3.8次。</p>
+                    <div class="case-metrics">
+                        <div class="metric"><span>81%</span>频次提升</div>
+                        <div class="metric"><span>0元</span>系统投入</div>
+                    </div>
+                </div>
+                <div class="case-card reveal">
+                    <div class="case-badge">多行业</div>
+                    <h3>建材 / 娱乐 / 零售</h3>
+                    <p>方案覆盖餐饮、建材、娱乐等多个行业，已帮助12家本地门店实现会员复购增长，验证可复制。</p>
+                    <div class="case-metrics">
+                        <div class="metric"><span>12家</span>合作门店</div>
+                        <div class="metric"><span>30%+</span>平均提升</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-tag">联系我们</span>
+                    <h2 class="section-title">免费体验<br>让数据说话</h2>
+                    <p class="contact-desc">留下您的联系方式，我们将免费为您的门店做一次客户数据分析，让您亲眼看到复购增长的空间。</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <strong>邮箱</strong>
+                                <span>252870601@qq.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <strong>电话</strong>
+                                <span>139-9577-1092</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💬</span>
+                            <div>
+                                <strong>微信咨询</strong>
+                                <span>添加手机号即可</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">姓名 *</label>
+                            <input type="text" id="name" name="name" placeholder="请输入您的姓名" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="company">门店/公司名称 *</label>
+                            <input type="text" id="company" name="company" placeholder="请输入门店或公司名称" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">联系电话 *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="请输入手机号码" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="industry">所属行业</label>
+                            <select id="industry" name="industry">
+                                <option value="">请选择</option>
+                                <option value="餐饮">餐饮</option>
+                                <option value="建材">建材</option>
+                                <option value="娱乐">娱乐</option>
+                                <option value="零售">零售</option>
+                                <option value="其他">其他</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">您的需求</label>
+                            <textarea id="message" name="message" rows="3" placeholder="请简要描述您的门店情况和需求..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">免费获取方案 →</button>
+                        <p class="form-note">提交即表示您同意我们的<a href="#">隐私政策</a></p>
+                    </form>
+                    <div class="form-success" id="formSuccess" style="display:none;">
+                        <div class="success-icon">✓</div>
+                        <h3>提交成功！</h3>
+                        <p>感谢您的关注，我们将尽快与您联系，为您定制专属方案。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#hero" class="logo">
+                        <span class="logo-icon">◆</span>
+                        <span class="logo-text">量涌网络</span>
+                    </a>
+                    <p>让流量变回头客</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>服务</h4>
+                        <a href="#services">客户管理系统</a>
+                        <a href="#services">数据分析</a>
+                        <a href="#services">复购运营</a>
+                        <a href="#services">同城流量</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>公司</h4>
+                        <a href="#about">关于我们</a>
+                        <a href="#cases">成功案例</a>
+                        <a href="#contact">联系我们</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 量涌网络科技. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
